@@ -1,0 +1,10 @@
+SYSTEM INFORMATION REPORT OUTPUT
+================================
+
+Run the following command in Ubuntu/Linux before final submission:
+
+  ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
+
+This placeholder intentionally avoids presenting Windows-generated or invented
+text as Linux terminal output. Replace it with the authentic script output.
+
