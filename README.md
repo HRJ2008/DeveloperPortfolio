@@ -12,9 +12,9 @@ DeveloperPortfolio is my semester capstone. It combines Linux system documentati
 | Roll number | 2601010180 |
 | University | KR Mangalam University |
 | Programme | B.Tech CSE Core |
-| Batch | **REPLACE_WITH_BATCH_YEARS** |
+| Batch | 2026–2030 |
 | GitHub | [HRJ2008](https://github.com/HRJ2008) |
-| LinkedIn | **REPLACE_WITH_LINKEDIN_URL** |
+| LinkedIn | [Harsh Raj Jha](https://www.linkedin.com/in/harsh-raj-jha-26219b411/) |
 | Website | [hrj2008.github.io/DeveloperPortfolio](https://hrj2008.github.io/DeveloperPortfolio/) |
 
 ## Capstone sections
@@ -33,7 +33,7 @@ DeveloperPortfolio/
 ├── Linux/             # system_profile.md, commands_output.txt
 ├── ShellScripts/      # sysinfo.sh, backup.sh, saved output
 ├── API/               # GitHub JSON, sample posts, API summary
-├── Portfolio/         # learning roadmap and resume.pdf upload slot
+├── Portfolio/         # learning roadmap and one-page technical resume
 ├── Screenshots/       # authentic demonstration evidence
 ├── .gitignore
 ├── README.md
