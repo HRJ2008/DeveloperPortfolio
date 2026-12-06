@@ -1,12 +1,11 @@
 # Screenshot checklist
 
-Add authentic screenshots with these exact filenames:
+- [GitHub profile](github_profile.png) shows the bio, profile README, and pinned DeveloperPortfolio.
+- [LinkedIn profile](linkedin_profile.png) shows the headline, education, and DeveloperPortfolio project.
+- [GitHub Pages](github_pages.png) shows the live website.
+- `backup_demo.png` is pending. It should show a successful Ubuntu `backup.sh` run and archive size.
 
-- `backup_demo.png` — successful `backup.sh` run and archive size
-- `github_profile.png` — bio, profile README, and pinned DeveloperPortfolio
-- `linkedin_profile.png` — headline, education, and DeveloperPortfolio project
-
-Recommended evidence: `linux_commands.png`, `sysinfo_demo.png`, `api_jq_output.png`, `git_log.png`, and `github_pages.png`.
+Additional demo evidence can include `linux_commands.png`, `sysinfo_demo.png`, `api_jq_output.png`, and `git_log.png`.
 
 Use screenshots from your own accounts and computer. Crop private notifications and unrelated personal information.
 

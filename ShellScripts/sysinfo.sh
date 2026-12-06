@@ -21,7 +21,7 @@ logical_cpus=$(awk -F: '$1 == "CPU(s)" {print $2 + 0; exit}' <<< "$cpu_details")
 physical_cores=$(lscpu -p=Core,Socket | awk -F, '!/^#/ && $1 ~ /^[0-9]+$/ && $2 ~ /^[0-9]+$/ {seen[$1 "," $2] = 1} END {for (pair in seen) count++; if (count) print count}')
 memory_values=$(free -h | awk '$1 == "Mem:" {print $2, $3}')
 read -r total_memory used_memory <<< "$memory_values"
-processes=$(ps -eo pid=,comm=,%cpu= | sort -k3,3nr)
+processes=$(ps -eo %cpu=,pid=,comm= | sort -k1,1nr)
 
 printf '%s\n' "============================================================"
 printf ' SYSTEM INFORMATION REPORT\n'
@@ -33,7 +33,7 @@ printf 'CPU model : %s\n' "${cpu_model:-Unavailable}"
 printf 'CPU cores : %s physical cores visible to Linux, %s logical CPUs\n' "${physical_cores:-unknown}" "$logical_cpus"
 printf 'Memory    : %s total, %s used\n' "$total_memory" "$used_memory"
 printf '\nTop 3 processes by CPU usage:\n'
-printf '%7s %-20s %s\n' 'PID' 'COMMAND' '%CPU'
+printf '%5s %7s %s\n' '%CPU' 'PID' 'COMMAND'
 head -n 3 <<< "$processes"
 printf '%s\n' "============================================================"
 printf 'Report generated successfully.\n'

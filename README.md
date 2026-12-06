@@ -60,6 +60,13 @@ jq length API/sample_posts.json
 
 See [`API/api_summary.md`](API/api_summary.md) for the explanation. The saved responses can also be inspected with `python3 API/inspect_responses.py`. Required screenshot filenames are documented in [`Screenshots/README.md`](Screenshots/README.md).
 
+## Screenshot evidence
+
+- [GitHub profile](Screenshots/github_profile.png) with my bio, skills table, and pinned capstone.
+- [LinkedIn profile](Screenshots/linkedin_profile.png) with education and the DeveloperPortfolio project.
+- [Live website](Screenshots/github_pages.png) deployed on GitHub Pages.
+- The Linux backup demonstration screenshot will be added after Ubuntu setup.
+
 ## Academic integrity
 
 Command outputs and screenshots must represent my own workstation and accounts. Machine-specific placeholders are explicitly marked instead of being presented as fabricated evidence.
