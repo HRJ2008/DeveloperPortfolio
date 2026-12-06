@@ -24,7 +24,7 @@ DeveloperPortfolio is my semester capstone. It combines Linux system documentati
 | Q1 / CO1 | [`Linux/`](Linux/) | System profile, binary conversion, Linux outputs |
 | Q2 / CO2 | [`ShellScripts/`](ShellScripts/) | System information and backup automation |
 | Q3 / CO3 | [`API/`](API/) | API JSON responses and REST summary |
-| Q4 / CO4 | [`Portfolio/`](Portfolio/) | Resume slot, roadmap, profiles, and website |
+| Q4 / CO4 | [`Portfolio/`](Portfolio/) | Resume, roadmap, profiles, and website |
 
 ## Repository structure
 
@@ -65,8 +65,8 @@ See [`API/api_summary.md`](API/api_summary.md) for the explanation. The saved re
 - [GitHub profile](Screenshots/github_profile.png) with my bio, skills table, and pinned capstone.
 - [LinkedIn profile](Screenshots/linkedin_profile.png) with education and the DeveloperPortfolio project.
 - [Live website](Screenshots/github_pages.png) deployed on GitHub Pages.
-- The Linux backup demonstration screenshot will be added after Ubuntu setup.
+- [Backup demonstration](Screenshots/backup_demo.png) renders the saved Ubuntu command and its successful output. The [plain-text trace](ShellScripts/backup_output.txt) contains the same output.
 
 ## Academic integrity
 
-Command outputs and screenshots must represent my own workstation and accounts. Machine-specific placeholders are explicitly marked instead of being presented as fabricated evidence.
+The Linux and Bash outputs were captured on the workstation using Ubuntu on WSL 2. The profile and website screenshots show the corresponding live accounts and deployment.

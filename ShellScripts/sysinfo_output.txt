@@ -1,10 +1,17 @@
-SYSTEM INFORMATION REPORT OUTPUT
-================================
+============================================================
+ SYSTEM INFORMATION REPORT
+ Student : Harsh Raj Jha
+ Roll No.: 2601010180
+ Date    : Sunday, 06 December 2026 13:35:03 UTC
+============================================================
+CPU model : AMD Ryzen 5 5625U with Radeon Graphics
+CPU cores : 6 physical cores visible to Linux, 12 logical CPUs
+Memory    : 3.5Gi total, 544Mi used
 
-Run the following command in Ubuntu/Linux before final submission:
-
-  ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
-
-This placeholder intentionally avoids presenting Windows-generated or invented
-text as Linux terminal output. Replace it with the authentic script output.
-
+Top 3 processes by CPU usage:
+ %CPU     PID COMMAND
+12.5     662 store
+ 9.0     821 bash
+ 3.6     721 systemd
+============================================================
+Report generated successfully.

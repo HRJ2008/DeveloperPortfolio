@@ -1,0 +1,2 @@
+$ ./ShellScripts/backup.sh /home/harsh/DeveloperPortfolio
+Backup created successfully: backup_2026-12-06_13-35-03.tar.gz (1.3M)
