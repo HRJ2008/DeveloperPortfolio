@@ -6,7 +6,7 @@ set -o nounset
 set -o pipefail
 
 student_name="Harsh Raj Jha"
-roll_number="REPLACE_WITH_ROLL_NUMBER"
+roll_number="2601010180"
 
 if command -v lscpu >/dev/null 2>&1; then
   cpu_model=$(lscpu | awk -F: '/Model name/ {sub(/^[[:space:]]+/, "", $2); print $2; exit}')

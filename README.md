@@ -9,9 +9,10 @@ DeveloperPortfolio is my semester capstone. It combines Linux system documentati
 | Field | Details |
 |---|---|
 | Name | Harsh Raj Jha |
-| Roll number | **REPLACE_WITH_ROLL_NUMBER** |
-| University | **REPLACE_WITH_UNIVERSITY** |
-| Batch | **REPLACE_WITH_BATCH** |
+| Roll number | 2601010180 |
+| University | KR Mangalam University |
+| Programme | B.Tech CSE Core |
+| Batch | **REPLACE_WITH_BATCH_YEARS** |
 | GitHub | [HRJ2008](https://github.com/HRJ2008) |
 | LinkedIn | **REPLACE_WITH_LINKEDIN_URL** |
 | Website | [hrj2008.github.io/DeveloperPortfolio](https://hrj2008.github.io/DeveloperPortfolio/) |
