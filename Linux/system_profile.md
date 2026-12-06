@@ -1,6 +1,6 @@
 # System Profile
 
-This document records the workstation used for the DeveloperPortfolio capstone. The hardware values below were collected from the laptop. Linux-specific OS and memory values must be refreshed after Ubuntu/WSL is installed by running the commands in the verification section.
+The Linux readings were captured on 6 December 2026 in Ubuntu running under WSL 2 on the workstation. The host and guest have different storage and memory readings because Linux runs in a virtualized environment.
 
 ## Hardware and operating system
 
@@ -8,15 +8,17 @@ This document records the workstation used for the DeveloperPortfolio capstone. 
 |---|---|
 | CPU | AMD Ryzen 5 5625U with Radeon Graphics |
 | CPU cores | 6 physical cores, 12 logical processors |
-| Memory | 7.35 GiB installed; available memory changes at runtime |
-| Primary storage | 476.94 GiB Micron MTFDKBA512QFM-1BD1AABHA SSD |
+| Host memory | 7.35 GiB reported by Windows |
+| Ubuntu memory | 3.5 GiB total, 3.0 GiB available at the time of capture |
+| Primary physical storage | 476.94 GiB Micron MTFDKBA512QFM-1BD1AABHA SSD |
+| Ubuntu root storage | 1 TiB virtual disk reported by `lsblk`, backed by the host filesystem |
 | Host operating system | Microsoft Windows 11 Pro, version 10.0.26300 |
-| Linux distribution | **To be updated after Ubuntu/WSL installation** |
-| Linux kernel | **To be updated after Ubuntu/WSL installation** |
+| Linux distribution | Ubuntu 26.04.1 LTS on WSL 2 |
+| Linux kernel | `6.18.58.1-microsoft-standard-WSL2` |
 
 ## Linux verification commands
 
-Run these commands in an Ubuntu/Linux terminal before final submission and update the Linux distribution, kernel, and runtime memory values above.
+These commands were used to verify the Linux environment. The sampled command outputs are in [`commands_output.txt`](commands_output.txt).
 
 ```bash
 lscpu
@@ -26,7 +28,7 @@ cat /etc/os-release
 uname -a
 ```
 
-For `lsblk`, a `ROTA` value of `0` indicates solid-state storage and `1` indicates a rotating hard disk.
+In WSL 2, `lsblk` describes the virtual disks. The physical SSD model and capacity were verified on the Windows host.
 
 ## Binary Number Representation
 
