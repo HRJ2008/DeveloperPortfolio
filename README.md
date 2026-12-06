@@ -58,7 +58,7 @@ curl --fail --silent --show-error https://jsonplaceholder.typicode.com/posts -o 
 jq length API/sample_posts.json
 ```
 
-See [`API/api_summary.md`](API/api_summary.md) for the explanation. Required screenshot filenames are documented in [`Screenshots/README.md`](Screenshots/README.md).
+See [`API/api_summary.md`](API/api_summary.md) for the explanation. The saved responses can also be inspected with `python3 API/inspect_responses.py`. Required screenshot filenames are documented in [`Screenshots/README.md`](Screenshots/README.md).
 
 ## Academic integrity
 
